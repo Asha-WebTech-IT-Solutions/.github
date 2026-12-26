@@ -83,12 +83,9 @@ We specialise in **web development, SaaS platforms, mobile apps, digital marketi
 | 02 | 🟠 [**ashawebtechitsolutions.in**](https://ashawebtechitsolutions.in/) | Company Website — India Domain |
 | 03 | 🟡 [**codelumeitsolution.com**](https://codelumeitsolution.com/) | Codelume IT Solution — Software & Web Development |
 | 04 | 🟢 [**webboxsoftware.com**](https://webboxsoftware.com/) | WebBox Software — Custom Software Solutions |
-| 05 | 🔵 [**futurewebdevs.com**](https://futurewebdevs.com/) | Future Web Devs — Web Development Brand |
-| 06 | 🟣 [**webdevprovider.in**](https://webdevprovider.in/) | Web Dev Provider — Website Development Services |
 | 07 | 🔴 [**marketingtech.in**](https://marketingtech.in/) | Digital Marketing & Growth Solutions |
 | 08 | 🟠 [**vanshtechnologies.in**](https://vanshtechnologies.in/) | IT Solutions & Software Development |
 | 09 | 🟡 [**algotrivo.com**](https://algotrivo.com/) | Algotrivo Technologies — Technology & Software Solutions |
-| 10 | 🟢 [**codetunix.com**](https://codetunix.com/) | Premium Web & App Development Agency |
 | 11 | 🔵 [**chandrabhansingh.in**](https://chandrabhansingh.in/) | Founder Brand — Chandrabhan Singh Dhakad |
 | 12 | 🟣 [**leadmappo.com**](https://leadmappo.com/) | Lead Generation & Marketing Automation SaaS |
 | 13 | 🔴 [**rigorfield.com**](https://rigorfield.com/) | RigorField — Custom Web Platform |
